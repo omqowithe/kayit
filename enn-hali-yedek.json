@@ -1,0 +1,1148 @@
+{
+ "customers": [
+  {
+   "ad": "BURCU KARA",
+   "adr": "BAŞKENT EMLAK KONUTLARI D-3 BLOK 0. KAT D:27",
+   "at": "Ev",
+   "em": "",
+   "il": "ANKARA",
+   "ilce": "ÇANKAYA",
+   "mah": "İLKBAHAR MH.",
+   "not": "",
+   "tc": "14720110376",
+   "tel": "05069597187",
+   "_id": "3g9y08q15kan9astttfj"
+  },
+  {
+   "ad": "VOLKAN IŞIK",
+   "adr": "1112 CD. NO:16/4 PINAR APT.",
+   "at": "Ev",
+   "em": "",
+   "il": "ANKARA",
+   "ilce": "ÇANKAYA",
+   "mah": "HUZUR",
+   "not": "",
+   "tc": "",
+   "tel": "05425804267",
+   "_id": "4q1wwqj9y69nmkio37z3"
+  },
+  {
+   "ad": "Yılmaz Yağız",
+   "adr": "Harbiye mh. Nisan sk. Güneş Sitesi ÇANKAYA/ANKARA",
+   "not": "",
+   "tc": "",
+   "tel": "05065607830",
+   "_id": "ai2xhfbtkl102no2ie12"
+  },
+  {
+   "ad": "REMZİYE ÇAKIR",
+   "adr": "761 SK. NO:35/6",
+   "at": "Ev",
+   "em": "",
+   "il": "ANKARA",
+   "ilce": "ÇANKAYA",
+   "mah": "NACİ ÇAKIR",
+   "not": "",
+   "tc": "",
+   "tel": "05394003782",
+   "_id": "b4w4spaj5t90imzzsoj0"
+  },
+  {
+   "ad": "EREN KILÇIK",
+   "adr": "Mürsel Uluç Mh. 931. cd 86/1 Yağmur Apt. Çankaya/Ankara",
+   "not": "",
+   "tc": "",
+   "tel": "05545532525",
+   "_id": "fiv50576wmmqvhvk50w6"
+  },
+  {
+   "ad": "TALİP AYRANCI",
+   "adr": "",
+   "at": "Ev",
+   "em": "",
+   "il": "",
+   "ilce": "",
+   "mah": "",
+   "not": "",
+   "tc": "",
+   "tel": "05314094003",
+   "_id": "l9is8kek4a1hoks2dkzy"
+  },
+  {
+   "ad": "MEHMET BUĞDAYCI",
+   "adr": "919 CD NO:3/15 UĞUR APT.",
+   "at": "Ev",
+   "em": "",
+   "il": "ANKARA",
+   "ilce": "ÇANKAYA",
+   "mah": "KEKLİK PINARI",
+   "not": "",
+   "tc": "",
+   "tel": "05363470963",
+   "_id": "nlfiwttau7az85h8vqai"
+  },
+  {
+   "ad": "BARAN KUTLUYER",
+   "adr": "İLKER CD.  NO:86/5",
+   "at": "Ev",
+   "em": "",
+   "il": "ANKARA",
+   "ilce": "ÇANKAYA",
+   "mah": "MÜRSEL ULUÇ",
+   "not": "",
+   "tc": "",
+   "tel": "05350489293",
+   "_id": "wecpn3q338vbh61mcdcy"
+  },
+  {
+   "ad": "MEHMET YILMAZ",
+   "adr": "ZÜLFÜ TİĞREL CD. NO:22/27",
+   "at": "Ev",
+   "em": "",
+   "il": "ANKARA",
+   "ilce": "ÇANKAYA",
+   "mah": "ORAN",
+   "not": "",
+   "tc": "",
+   "tel": "05055156377",
+   "_id": "ztiv5bm4ydqt2dk5sypi"
+  }
+ ],
+ "debts": [
+  {
+   "gun": "2026-12-07",
+   "lines": [
+    {
+     "ad": "Almoss Halı MİRANDA 3579 KREM",
+     "adet": 2,
+     "fiyat": 7560
+    },
+    {
+     "ad": "Almoss Halı MİRANDA 3579 KREM",
+     "adet": 2,
+     "fiyat": 9450
+    },
+    {
+     "ad": "Almoss Halı MİRANDA 3579 KREM",
+     "adet": 1,
+     "fiyat": 3960
+    },
+    {
+     "ad": "Almoss Halı MİRANDA 3579 KREM",
+     "adet": 1,
+     "fiyat": 4950
+    },
+    {
+     "ad": "Almoss Halı MİRANDA 3579 GRİ",
+     "adet": 2,
+     "fiyat": 13050
+    },
+    {
+     "ad": "Kashe Halı HERİTAGE 8260",
+     "adet": 1,
+     "fiyat": 8400
+    },
+    {
+     "ad": "Almoss Halı ESPADON 5642 BEJ",
+     "adet": 1,
+     "fiyat": 4000
+    },
+    {
+     "ad": "Artemis Halı SAMOA 6433C KREM/BEJ",
+     "adet": 1,
+     "fiyat": 5940
+    },
+    {
+     "ad": "Kashe Halı VERONA 7019 KREM",
+     "adet": 1,
+     "fiyat": 6630
+    }
+   ],
+   "musteri": "MEHMET BUĞDAYCI",
+   "odemeler": [],
+   "pesinat": 4000,
+   "plan": [
+    {
+     "tutar": 30000,
+     "vade": "2027-01-06"
+    },
+    {
+     "tutar": 30000,
+     "vade": "2027-02-06"
+    },
+    {
+     "tutar": 30000,
+     "vade": "2027-03-06"
+    }
+   ],
+   "saleId": "zlx8o7w0pbsbs1zwcs61",
+   "taksit": 3,
+   "tel": "05363470963",
+   "toplam": 94000,
+   "ts": 1796631618262,
+   "urun": "Almoss Halı MİRANDA 3579 KREM ×2, Almoss Halı MİRANDA 3579 KREM ×2, Almoss Halı MİRANDA 3579 KREM ×1, Almoss Halı MİRANDA 3579 KREM ×1, Almoss Halı MİRANDA 3579 GRİ ×2, Kashe Halı HERİTAGE 8260 ×1, Almoss Halı ESPADON 5642 BEJ ×1, Artemis Halı SAMOA 6433C KREM/BEJ ×1, Kashe Halı VERONA 7019 KREM ×1",
+   "_id": "70uejcdcb6tlefjgjmq8"
+  },
+  {
+   "gun": "2026-12-06",
+   "lines": [
+    {
+     "ad": "Kashe Verona 7018 Vizon",
+     "adet": 1,
+     "fiyat": 8397
+    },
+    {
+     "ad": "Kashe Verona 7018 Vizon",
+     "adet": 1,
+     "fiyat": 6238
+    },
+    {
+     "ad": "Kashe Verona 7018 Vizon",
+     "adet": 1,
+     "fiyat": 10365
+    }
+   ],
+   "musteri": "EREN KILÇIK",
+   "odemeler": [],
+   "pesinat": 5000,
+   "plan": [
+    {
+     "tutar": 4000,
+     "vade": "2027-01-05"
+    },
+    {
+     "tutar": 4000,
+     "vade": "2027-02-05"
+    },
+    {
+     "tutar": 4000,
+     "vade": "2027-03-05"
+    },
+    {
+     "tutar": 4000,
+     "vade": "2027-04-05"
+    },
+    {
+     "tutar": 4000,
+     "vade": "2027-05-05"
+    }
+   ],
+   "saleId": "l1czqknhp1b27lo77lij",
+   "taksit": 5,
+   "tel": "05545532525",
+   "toplam": 25000,
+   "ts": 1796584392749,
+   "urun": "Kashe Verona 7018 Vizon ×1, Kashe Verona 7018 Vizon ×1, Kashe Verona 7018 Vizon ×1",
+   "_id": "nl61gyq00h5flcz2n5t0"
+  }
+ ],
+ "ledger": [
+  {
+   "gun": "2026-12-06",
+   "kat": "Veresiye tahsilatı",
+   "not": "EREN KILÇIK",
+   "odeme": "Havale",
+   "tip": "gelir",
+   "ts": 1796569835312,
+   "tutar": 5000,
+   "_id": "g9nnnuakxnnddn8x6524"
+  }
+ ],
+ "orders": [
+  {
+   "ad": "Kashe Halı COMFORT GRİ",
+   "adet": 2,
+   "durum": "teslim",
+   "fiyat": 3700,
+   "geldiTs": 1796650705414,
+   "gun": "2026-12-07",
+   "kod": "GRİ",
+   "marka": "Kashe Halı",
+   "musteri": "REMZİYE ÇAKIR",
+   "olcu": "100x170",
+   "saleId": "q2vr1v7azvlklbe8sl2v",
+   "seri": "COMFORT",
+   "tel": "05394003782",
+   "teslimGun": "2026-12-07",
+   "teslimTs": 1796652428608,
+   "ts": 1796632892397,
+   "_id": "0lmehunzjrx2xu8d51tc"
+  },
+  {
+   "ad": "Kashe Verona 7018 Vizon",
+   "adet": 1,
+   "durum": "iptal",
+   "fiyat": 6238,
+   "geldiTs": 0,
+   "gun": "2026-12-06",
+   "musteri": "EREN KILÇIK",
+   "olcu": "90*350",
+   "saleId": "1ggsvu271yd1k1x7mqca",
+   "tel": "05545532525",
+   "teslimTs": 0,
+   "ts": 1796568340129,
+   "_id": "1g1m9vujikyg7bou98e7"
+  },
+  {
+   "ad": "Ekohalı VENTURA SISAL VNT 01 NATURAL TERRA",
+   "adet": 1,
+   "durum": "siparis",
+   "fiyat": 5600,
+   "geldiTs": 0,
+   "gun": "2026-12-07",
+   "kod": "VNT 01 NATURAL TERRA",
+   "marka": "Ekohalı",
+   "musteri": "MEHMET YILMAZ",
+   "olcu": "80x350",
+   "saleId": "hecnl4xwrtz1dj5uoxwe",
+   "seri": "VENTURA SISAL",
+   "tel": "05055156377",
+   "teslimTs": 0,
+   "ts": 1796632229397,
+   "_id": "1v1mg3o46azlzgj7wkvo"
+  },
+  {
+   "ad": "Ekohalı SAPPHIRE SPH 01 CREAM",
+   "adet": 1,
+   "durum": "siparis",
+   "fiyat": 8700,
+   "geldiTs": 0,
+   "gun": "2026-12-07",
+   "kod": "SPH 01 CREAM",
+   "marka": "Ekohalı",
+   "musteri": "BURCU KARA",
+   "olcu": "90x300",
+   "saleId": "3oub6ersxoynl9uwp9kx",
+   "seri": "SAPPHIRE",
+   "tel": "05069597187",
+   "teslimTs": 0,
+   "ts": 1796633423412,
+   "_id": "54iyqw0tlh5n65hb67om"
+  },
+  {
+   "ad": "Kashe Verona 7018 Vizon",
+   "adet": 1,
+   "durum": "geldi",
+   "fiyat": 6238,
+   "geldiTs": 1796650689849,
+   "gun": "2026-12-06",
+   "musteri": "EREN KILÇIK",
+   "olcu": "95x260",
+   "saleId": "l1czqknhp1b27lo77lij",
+   "tel": "05545532525",
+   "teslimTs": 0,
+   "ts": 1796584392749,
+   "_id": "6g3cg1tvtfxtsjt76nxw"
+  },
+  {
+   "ad": "JEL TABAN JEL BORDO BORDO",
+   "adet": 2,
+   "durum": "siparis",
+   "fiyat": 3600,
+   "geldiTs": 0,
+   "gun": "2026-12-07",
+   "kod": "BORDO",
+   "marka": "JEL TABAN",
+   "musteri": "VOLKAN IŞIK",
+   "olcu": "200x300",
+   "saleId": "98bcylghpz5h0gpxwudx",
+   "seri": "JEL BORDO",
+   "tel": "05425804267",
+   "teslimTs": 0,
+   "ts": 1796632512502,
+   "_id": "82j29jiidxjs0hz16zdk"
+  },
+  {
+   "ad": "Almoss Halı MİRANDA 3579 KREM",
+   "adet": 1,
+   "durum": "teslim",
+   "fiyat": 3960,
+   "geldiTs": 1796631710497,
+   "gun": "2026-12-07",
+   "kod": "3579 KREM",
+   "marka": "Almoss Halı",
+   "musteri": "MEHMET BUĞDAYCI",
+   "olcu": "80x220",
+   "saleId": "zlx8o7w0pbsbs1zwcs61",
+   "seri": "MİRANDA",
+   "tel": "05363470963",
+   "teslimGun": "2026-12-07",
+   "teslimTs": 1796631711792,
+   "ts": 1796631618262,
+   "_id": "8kj6l4wyszm598w1v1lz"
+  },
+  {
+   "ad": "Kashe Verona 7018 Vizon",
+   "adet": 1,
+   "durum": "geldi",
+   "fiyat": 10365,
+   "geldiTs": 1796650692037,
+   "gun": "2026-12-06",
+   "musteri": "EREN KILÇIK",
+   "olcu": "120x360",
+   "saleId": "l1czqknhp1b27lo77lij",
+   "tel": "05545532525",
+   "teslimTs": 0,
+   "ts": 1796584392749,
+   "_id": "8pssngtywwf14dfvlo7r"
+  },
+  {
+   "ad": "Almoss Halı CARİNA 8327 GRİ",
+   "adet": 1,
+   "durum": "siparis",
+   "fiyat": 10000,
+   "geldiTs": 0,
+   "gun": "2026-12-07",
+   "kod": "8327 GRİ",
+   "marka": "Almoss Halı",
+   "musteri": "MEHMET YILMAZ",
+   "olcu": "180x240",
+   "saleId": "hecnl4xwrtz1dj5uoxwe",
+   "seri": "CARİNA",
+   "tel": "05055156377",
+   "teslimTs": 0,
+   "ts": 1796632229397,
+   "_id": "9vpqasq414thouh5mul5"
+  },
+  {
+   "ad": "Kashe Verona 7018 Vizon",
+   "adet": 1,
+   "durum": "iptal",
+   "fiyat": 6238,
+   "geldiTs": 0,
+   "gun": "2026-12-06",
+   "musteri": "EREN KILÇIK",
+   "olcu": "95*260",
+   "saleId": "1ggsvu271yd1k1x7mqca",
+   "tel": "05545532525",
+   "teslimTs": 0,
+   "ts": 1796568340129,
+   "_id": "aiqhqvm4dntm6j218tly"
+  },
+  {
+   "ad": "Almoss Halı MİRANDA 3579 KREM",
+   "adet": 1,
+   "durum": "siparis",
+   "fiyat": 4950,
+   "geldiTs": 0,
+   "gun": "2026-12-07",
+   "kod": "3579 KREM",
+   "marka": "Almoss Halı",
+   "musteri": "MEHMET BUĞDAYCI",
+   "olcu": "100x220",
+   "saleId": "zlx8o7w0pbsbs1zwcs61",
+   "seri": "MİRANDA",
+   "tel": "05363470963",
+   "teslimTs": 0,
+   "ts": 1796631618262,
+   "_id": "c3y9j1ea74e93afznuhs"
+  },
+  {
+   "ad": "Kashe Verona 7018 Vizon",
+   "adet": 1,
+   "durum": "iptal",
+   "fiyat": 6238,
+   "geldiTs": 0,
+   "gun": "2026-12-06",
+   "musteri": "EREN KILÇIK",
+   "olcu": "120*360",
+   "saleId": "1ggsvu271yd1k1x7mqca",
+   "tel": "05545532525",
+   "teslimTs": 0,
+   "ts": 1796568340129,
+   "_id": "d35inwra9r3jxulnh64p"
+  },
+  {
+   "ad": "Almoss Halı MİRANDA 3579 KREM",
+   "adet": 2,
+   "durum": "teslim",
+   "fiyat": 7560,
+   "geldiTs": 1796631675382,
+   "gun": "2026-12-07",
+   "kod": "3579 KREM",
+   "marka": "Almoss Halı",
+   "musteri": "MEHMET BUĞDAYCI",
+   "olcu": "80x420",
+   "saleId": "zlx8o7w0pbsbs1zwcs61",
+   "seri": "MİRANDA",
+   "tel": "05363470963",
+   "teslimGun": "2026-12-07",
+   "teslimTs": 1796631693957,
+   "ts": 1796631618262,
+   "_id": "eyv231rxb9qgxqmgkd4y"
+  },
+  {
+   "ad": "Kashe Halı HARMONY 5311A BEJ",
+   "adet": 1,
+   "durum": "teslim",
+   "fiyat": 20000,
+   "geldiTs": 1796633445038,
+   "gun": "2026-12-07",
+   "kod": "5311A BEJ",
+   "marka": "Kashe Halı",
+   "musteri": "BURCU KARA",
+   "olcu": "200x290",
+   "saleId": "3oub6ersxoynl9uwp9kx",
+   "seri": "HARMONY",
+   "tel": "05069597187",
+   "teslimGun": "2026-12-07",
+   "teslimTs": 1796633446192,
+   "ts": 1796633423412,
+   "_id": "kjd8yauxtj3rx6vomdpq"
+  },
+  {
+   "ad": "Ekohalı SAPPHIRE SPH 01 CREAM",
+   "adet": 1,
+   "durum": "siparis",
+   "fiyat": 16000,
+   "geldiTs": 0,
+   "gun": "2026-12-07",
+   "kod": "SPH 01 CREAM",
+   "marka": "Ekohalı",
+   "musteri": "BARAN KUTLUYER",
+   "olcu": "200x290",
+   "saleId": "8wjjeo8yn7kzpxgfr6ts",
+   "seri": "SAPPHIRE",
+   "tel": "05350489293",
+   "teslimTs": 0,
+   "ts": 1796651001895,
+   "_id": "m6dapq2jba0f3uv32v72"
+  },
+  {
+   "ad": "Kashe Halı VERONA 7017 ANTRASİT",
+   "adet": 1,
+   "durum": "teslim",
+   "fiyat": 9600,
+   "geldiTs": 1796650709078,
+   "gun": "2026-12-07",
+   "kod": "7017 ANTRASİT",
+   "marka": "Kashe Halı",
+   "musteri": "REMZİYE ÇAKIR",
+   "olcu": "100x480",
+   "saleId": "q2vr1v7azvlklbe8sl2v",
+   "seri": "VERONA",
+   "tel": "05394003782",
+   "teslimGun": "2026-12-07",
+   "teslimTs": 1796652429343,
+   "ts": 1796632892397,
+   "_id": "mgruc02vnyepfnjesf6y"
+  },
+  {
+   "ad": "Almoss Halı MİRANDA 3579 GRİ",
+   "adet": 2,
+   "durum": "teslim",
+   "fiyat": 13050,
+   "geldiTs": 1796631665252,
+   "gun": "2026-12-07",
+   "kod": "3579 GRİ",
+   "marka": "Almoss Halı",
+   "musteri": "MEHMET BUĞDAYCI",
+   "olcu": "200x290",
+   "saleId": "zlx8o7w0pbsbs1zwcs61",
+   "seri": "MİRANDA",
+   "tel": "05363470963",
+   "teslimGun": "2026-12-07",
+   "teslimTs": 1796631693088,
+   "ts": 1796631618262,
+   "_id": "n64srakgowibpxzayk9h"
+  },
+  {
+   "ad": "Almoss Halı CARİNA 8327 GRİ",
+   "adet": 1,
+   "durum": "siparis",
+   "fiyat": 5000,
+   "geldiTs": 0,
+   "gun": "2026-12-07",
+   "kod": "8327 GRİ",
+   "marka": "Almoss Halı",
+   "musteri": "MEHMET YILMAZ",
+   "olcu": "80x300",
+   "saleId": "hecnl4xwrtz1dj5uoxwe",
+   "seri": "CARİNA",
+   "tel": "05055156377",
+   "teslimTs": 0,
+   "ts": 1796632229397,
+   "_id": "nfyq0sxekjpiq4e5abat"
+  },
+  {
+   "ad": "Almoss Halı ESPADON 5642 BEJ",
+   "adet": 1,
+   "durum": "teslim",
+   "fiyat": 4000,
+   "geldiTs": 1796631660337,
+   "gun": "2026-12-07",
+   "kod": "5642 BEJ",
+   "marka": "Almoss Halı",
+   "musteri": "MEHMET BUĞDAYCI",
+   "olcu": "120x120",
+   "saleId": "zlx8o7w0pbsbs1zwcs61",
+   "seri": "ESPADON",
+   "tel": "05363470963",
+   "teslimGun": "2026-12-07",
+   "teslimTs": 1796631692197,
+   "ts": 1796631618262,
+   "_id": "o26np28975i5ep9gxd10"
+  },
+  {
+   "ad": "Kreasyon (Boutique Halı) FLORİA FL004 KREM",
+   "adet": 1,
+   "durum": "geldi",
+   "fiyat": 14260,
+   "geldiTs": 1796640602118,
+   "gun": "2026-12-07",
+   "kod": "FL004 KREM",
+   "marka": "Kreasyon (Boutique Halı)",
+   "musteri": "TALİP AYRANCI",
+   "olcu": "200x310",
+   "saleId": "c0l6edijthtzoz2kdkws",
+   "seri": "FLORİA",
+   "tel": "05314094003",
+   "teslimTs": 0,
+   "ts": 1796634076863,
+   "_id": "oni70k365222agj5sqns"
+  },
+  {
+   "ad": "Kashe Halı VERONA 7019 KREM",
+   "adet": 1,
+   "durum": "teslim",
+   "fiyat": 6630,
+   "geldiTs": 1796631657227,
+   "gun": "2026-12-07",
+   "kod": "7019 KREM",
+   "marka": "Kashe Halı",
+   "musteri": "MEHMET BUĞDAYCI",
+   "olcu": "120x280",
+   "saleId": "zlx8o7w0pbsbs1zwcs61",
+   "seri": "VERONA",
+   "tel": "05363470963",
+   "teslimGun": "2026-12-07",
+   "teslimTs": 1796631691317,
+   "ts": 1796631618262,
+   "_id": "pa3cgtxoq36j81tdspak"
+  },
+  {
+   "ad": "Almoss Halı MİRANDA 3579 KREM",
+   "adet": 2,
+   "durum": "siparis",
+   "fiyat": 9450,
+   "geldiTs": 0,
+   "gun": "2026-12-07",
+   "kod": "3579 KREM",
+   "marka": "Almoss Halı",
+   "musteri": "MEHMET BUĞDAYCI",
+   "olcu": "100x420",
+   "saleId": "zlx8o7w0pbsbs1zwcs61",
+   "seri": "MİRANDA",
+   "tel": "05363470963",
+   "teslimTs": 0,
+   "ts": 1796631618262,
+   "_id": "qa8dpf2r1pz9d4qab2d8"
+  },
+  {
+   "ad": "Kashe Verona 7018 Vizon",
+   "adet": 1,
+   "durum": "geldi",
+   "fiyat": 8397,
+   "geldiTs": 1796650693202,
+   "gun": "2026-12-06",
+   "musteri": "EREN KILÇIK",
+   "olcu": "90x350",
+   "saleId": "l1czqknhp1b27lo77lij",
+   "tel": "05545532525",
+   "teslimTs": 0,
+   "ts": 1796584392749,
+   "_id": "se9cccgsb5wzr5w2c7bu"
+  },
+  {
+   "ad": "Artemis Halı SAMOA 6433C KREM/BEJ",
+   "adet": 1,
+   "durum": "teslim",
+   "fiyat": 5940,
+   "geldiTs": 1796631646961,
+   "gun": "2026-12-07",
+   "kod": "6433C KREM/BEJ",
+   "marka": "Artemis Halı",
+   "musteri": "MEHMET BUĞDAYCI",
+   "olcu": "120x220",
+   "saleId": "zlx8o7w0pbsbs1zwcs61",
+   "seri": "SAMOA",
+   "tel": "05363470963",
+   "teslimGun": "2026-12-07",
+   "teslimTs": 1796631690127,
+   "ts": 1796631618262,
+   "_id": "srlufssseacy4j1fk0lo"
+  },
+  {
+   "ad": "ELİT SİSAL 7354 BEYAZ",
+   "adet": 1,
+   "durum": "siparis",
+   "fiyat": 3500,
+   "geldiTs": 0,
+   "gun": "2026-12-06",
+   "musteri": "Yılmaz Yağız",
+   "olcu": "80*300",
+   "saleId": "khh7as41mdsv2up7t8sc",
+   "tel": "05065607830",
+   "teslimTs": 0,
+   "ts": 1796569742629,
+   "_id": "thtzjz6thu9xwng5tzyv"
+  },
+  {
+   "ad": "Kashe Halı HERİTAGE 8260",
+   "adet": 1,
+   "durum": "teslim",
+   "fiyat": 8400,
+   "geldiTs": 1796631643547,
+   "gun": "2026-12-07",
+   "kod": "8260",
+   "marka": "Kashe Halı",
+   "musteri": "MEHMET BUĞDAYCI",
+   "olcu": "200x200",
+   "saleId": "zlx8o7w0pbsbs1zwcs61",
+   "seri": "HERİTAGE",
+   "tel": "05363470963",
+   "teslimGun": "2026-12-07",
+   "teslimTs": 1796631690657,
+   "ts": 1796631618262,
+   "_id": "u5carc1kifbgmd7fcww0"
+  }
+ ],
+ "payments": [
+  {
+   "durum": "odendi",
+   "kat": "Veresiye tahsilatı",
+   "kime": "EREN KILÇIK",
+   "tip": "alacak",
+   "ts": 1796569866438,
+   "tutar": 20000,
+   "vade": "2026-12-06",
+   "_id": "6w9y92ixt04bjn6utjep"
+  },
+  {
+   "durum": "odendi",
+   "kat": "Veresiye tahsilatı",
+   "kime": "EREN KILÇIK",
+   "tip": "alacak",
+   "ts": 1796569013972,
+   "tutar": 5000,
+   "vade": "2026-12-06",
+   "_id": "f643hxjzv9tx30b53tnc"
+  }
+ ],
+ "sales": [
+  {
+   "gun": "2026-12-06",
+   "indirim": 0,
+   "iptal": true,
+   "iptalTs": 1796584419088,
+   "lines": [
+    {
+     "ad": "Kashe Verona 7018 Vizon",
+     "adet": 1,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 6238,
+     "olcu": "95*260"
+    },
+    {
+     "ad": "Kashe Verona 7018 Vizon",
+     "adet": 1,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 10365,
+     "olcu": "120*360"
+    },
+    {
+     "ad": "Kashe Verona 7018 Vizon",
+     "adet": 1,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 8397,
+     "olcu": "90*350"
+    }
+   ],
+   "musteri": "EREN KILÇIK",
+   "not": "",
+   "odeme": "Veresiye",
+   "total": 25000,
+   "ts": 1796568340129,
+   "_id": "1ggsvu271yd1k1x7mqca"
+  },
+  {
+   "gun": "2026-12-07",
+   "indirim": 0,
+   "kart": {
+    "banka": "Vakıfbank",
+    "cekim": "Tek çekim",
+    "taksit": 1
+   },
+   "lines": [
+    {
+     "ad": "Kashe Halı HARMONY 5311A BEJ",
+     "adet": 1,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 20000,
+     "kod": "5311A BEJ",
+     "marka": "Kashe Halı",
+     "olcu": "200x290",
+     "seri": "HARMONY"
+    },
+    {
+     "ad": "Ekohalı SAPPHIRE SPH 01 CREAM",
+     "adet": 1,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 8700,
+     "kod": "SPH 01 CREAM",
+     "marka": "Ekohalı",
+     "olcu": "90x300",
+     "seri": "SAPPHIRE"
+    }
+   ],
+   "musteri": "BURCU KARA",
+   "not": "",
+   "odeme": "Kart",
+   "total": 28700,
+   "ts": 1796633423412,
+   "_id": "3oub6ersxoynl9uwp9kx"
+  },
+  {
+   "gun": "2026-12-07",
+   "indirim": 0,
+   "kart": {
+    "banka": "Vakıfbank",
+    "cekim": "Taksitli",
+    "taksit": 5
+   },
+   "lines": [
+    {
+     "ad": "Ekohalı SAPPHIRE SPH 01 CREAM",
+     "adet": 1,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 16000,
+     "kod": "SPH 01 CREAM",
+     "marka": "Ekohalı",
+     "olcu": "200x290",
+     "seri": "SAPPHIRE"
+    }
+   ],
+   "musteri": "BARAN KUTLUYER",
+   "not": "",
+   "odeme": "Kart",
+   "total": 16000,
+   "ts": 1796651001895,
+   "_id": "8wjjeo8yn7kzpxgfr6ts"
+  },
+  {
+   "gun": "2026-12-07",
+   "indirim": 0,
+   "kart": {
+    "banka": "Vakıfbank",
+    "cekim": "Taksitli",
+    "taksit": 5
+   },
+   "lines": [
+    {
+     "ad": "JEL TABAN JEL BORDO BORDO",
+     "adet": 2,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 3600,
+     "kod": "BORDO",
+     "marka": "JEL TABAN",
+     "olcu": "200x300",
+     "seri": "JEL BORDO"
+    }
+   ],
+   "musteri": "VOLKAN IŞIK",
+   "not": "",
+   "odeme": "Kart",
+   "total": 7200,
+   "ts": 1796632512502,
+   "_id": "98bcylghpz5h0gpxwudx"
+  },
+  {
+   "gun": "2026-12-07",
+   "indirim": 0,
+   "kart": {
+    "banka": "Vakıfbank",
+    "cekim": "Tek çekim",
+    "taksit": 1
+   },
+   "lines": [
+    {
+     "ad": "Kreasyon (Boutique Halı) FLORİA FL004 KREM",
+     "adet": 1,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 14260,
+     "kod": "FL004 KREM",
+     "marka": "Kreasyon (Boutique Halı)",
+     "olcu": "200x310",
+     "seri": "FLORİA"
+    }
+   ],
+   "musteri": "TALİP AYRANCI",
+   "not": "",
+   "odeme": "Kart",
+   "total": 14260,
+   "ts": 1796634076863,
+   "_id": "c0l6edijthtzoz2kdkws"
+  },
+  {
+   "gun": "2026-12-07",
+   "indirim": 0,
+   "kart": {
+    "banka": "Vakıfbank",
+    "cekim": "Taksitli",
+    "taksit": 5
+   },
+   "lines": [
+    {
+     "ad": "Ekohalı VENTURA SISAL VNT 01 NATURAL TERRA",
+     "adet": 1,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 5600,
+     "kod": "VNT 01 NATURAL TERRA",
+     "marka": "Ekohalı",
+     "olcu": "80x350",
+     "seri": "VENTURA SISAL"
+    },
+    {
+     "ad": "Almoss Halı CARİNA 8327 GRİ",
+     "adet": 1,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 10000,
+     "kod": "8327 GRİ",
+     "marka": "Almoss Halı",
+     "olcu": "180x240",
+     "seri": "CARİNA"
+    },
+    {
+     "ad": "Almoss Halı CARİNA 8327 GRİ",
+     "adet": 1,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 5000,
+     "kod": "8327 GRİ",
+     "marka": "Almoss Halı",
+     "olcu": "80x300",
+     "seri": "CARİNA"
+    }
+   ],
+   "musteri": "MEHMET YILMAZ",
+   "not": "",
+   "odeme": "Kart",
+   "total": 20600,
+   "ts": 1796632229397,
+   "_id": "hecnl4xwrtz1dj5uoxwe"
+  },
+  {
+   "gun": "2026-12-06",
+   "indirim": 0,
+   "lines": [
+    {
+     "ad": "ELİT SİSAL 7354 BEYAZ",
+     "adet": 1,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 3500,
+     "olcu": "80*300"
+    }
+   ],
+   "musteri": "Yılmaz Yağız",
+   "not": "2 taksit",
+   "odeme": "Kart",
+   "total": 3500,
+   "ts": 1796569742629,
+   "_id": "khh7as41mdsv2up7t8sc"
+  },
+  {
+   "gun": "2026-12-06",
+   "indirim": 0,
+   "lines": [
+    {
+     "ad": "Kashe Verona 7018 Vizon",
+     "adet": 1,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 8397,
+     "olcu": "90x350"
+    },
+    {
+     "ad": "Kashe Verona 7018 Vizon",
+     "adet": 1,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 6238,
+     "olcu": "95x260"
+    },
+    {
+     "ad": "Kashe Verona 7018 Vizon",
+     "adet": 1,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 10365,
+     "olcu": "120x360"
+    }
+   ],
+   "musteri": "EREN KILÇIK",
+   "not": "",
+   "odeme": "Veresiye",
+   "pesinat": 5000,
+   "total": 25000,
+   "ts": 1796584392749,
+   "_id": "l1czqknhp1b27lo77lij"
+  },
+  {
+   "gun": "2026-12-07",
+   "indirim": 0,
+   "lines": [
+    {
+     "ad": "Kashe Halı VERONA 7017 ANTRASİT",
+     "adet": 1,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 9600,
+     "kod": "7017 ANTRASİT",
+     "marka": "Kashe Halı",
+     "olcu": "100x480",
+     "seri": "VERONA"
+    },
+    {
+     "ad": "Kashe Halı COMFORT GRİ",
+     "adet": 2,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 3700,
+     "kod": "GRİ",
+     "marka": "Kashe Halı",
+     "olcu": "100x170",
+     "seri": "COMFORT"
+    }
+   ],
+   "musteri": "REMZİYE ÇAKIR",
+   "not": "GİZEM: 05393830072",
+   "odeme": "Nakit",
+   "total": 17000,
+   "ts": 1796632892397,
+   "_id": "q2vr1v7azvlklbe8sl2v"
+  },
+  {
+   "gun": "2026-12-07",
+   "indirim": 0,
+   "lines": [
+    {
+     "ad": "Almoss Halı MİRANDA 3579 KREM",
+     "adet": 2,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 7560,
+     "kod": "3579 KREM",
+     "marka": "Almoss Halı",
+     "olcu": "80x420",
+     "seri": "MİRANDA"
+    },
+    {
+     "ad": "Almoss Halı MİRANDA 3579 KREM",
+     "adet": 2,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 9450,
+     "kod": "3579 KREM",
+     "marka": "Almoss Halı",
+     "olcu": "100x420",
+     "seri": "MİRANDA"
+    },
+    {
+     "ad": "Almoss Halı MİRANDA 3579 KREM",
+     "adet": 1,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 3960,
+     "kod": "3579 KREM",
+     "marka": "Almoss Halı",
+     "olcu": "80x220",
+     "seri": "MİRANDA"
+    },
+    {
+     "ad": "Almoss Halı MİRANDA 3579 KREM",
+     "adet": 1,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 4950,
+     "kod": "3579 KREM",
+     "marka": "Almoss Halı",
+     "olcu": "100x220",
+     "seri": "MİRANDA"
+    },
+    {
+     "ad": "Almoss Halı MİRANDA 3579 GRİ",
+     "adet": 2,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 13050,
+     "kod": "3579 GRİ",
+     "marka": "Almoss Halı",
+     "olcu": "200x290",
+     "seri": "MİRANDA"
+    },
+    {
+     "ad": "Kashe Halı HERİTAGE 8260",
+     "adet": 1,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 8400,
+     "kod": "8260",
+     "marka": "Kashe Halı",
+     "olcu": "200x200",
+     "seri": "HERİTAGE"
+    },
+    {
+     "ad": "Almoss Halı ESPADON 5642 BEJ",
+     "adet": 1,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 4000,
+     "kod": "5642 BEJ",
+     "marka": "Almoss Halı",
+     "olcu": "120x120",
+     "seri": "ESPADON"
+    },
+    {
+     "ad": "Artemis Halı SAMOA 6433C KREM/BEJ",
+     "adet": 1,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 5940,
+     "kod": "6433C KREM/BEJ",
+     "marka": "Artemis Halı",
+     "olcu": "120x220",
+     "seri": "SAMOA"
+    },
+    {
+     "ad": "Kashe Halı VERONA 7019 KREM",
+     "adet": 1,
+     "alis": 0,
+     "durum": "siparis",
+     "fiyat": 6630,
+     "kod": "7019 KREM",
+     "marka": "Kashe Halı",
+     "olcu": "120x280",
+     "seri": "VERONA"
+    }
+   ],
+   "musteri": "MEHMET BUĞDAYCI",
+   "not": "ESPADON 120*120 YUVARLAK \nHERİTAGE 200*200 KARE",
+   "odeme": "Veresiye",
+   "pesinat": 4000,
+   "total": 94000,
+   "ts": 1796631618262,
+   "_id": "zlx8o7w0pbsbs1zwcs61"
+  }
+ ]
+}
